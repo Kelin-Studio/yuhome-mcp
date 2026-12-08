@@ -1,0 +1,24 @@
+{
+  "name": "yuhome",
+  "version": "1.0.0",
+  "description": "YU HOME Singapore: products and prices shown on the site, showrooms, FAQs, warranty, Safe Nest insurance and how to enquire. Read-only, no sign-in.",
+  "author": {
+    "name": "YU HOME",
+    "url": "https://yuhome.com.sg"
+  },
+  "homepage": "https://yuhome.com.sg",
+  "repository": "https://github.com/Kelin-Studio/yuhome-mcp",
+  "license": "MIT",
+  "keywords": [
+    "laundry",
+    "singapore",
+    "hdb",
+    "home-appliances",
+    "water-purifier",
+    "showroom",
+    "warranty",
+    "read-only"
+  ],
+  "displayName": "YU HOME",
+  "logo": "assets/logo.png"
+}

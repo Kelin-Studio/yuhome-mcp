@@ -1,0 +1,11 @@
+{
+  "name": "yuhome",
+  "version": "1.0.0",
+  "description": "YU HOME, automated laundry systems and home appliances in Singapore",
+  "mcpServers": {
+    "yuhome": {
+      "httpUrl": "https://yuhome-mcp.vercel.app/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,353 @@
+{
+ "site": "https://yuhome.com.sg",
+ "snapshotDate": "2026-12-08",
+ "priceNote": "Prices are the ones shown on yuhome.com.sg on the snapshot date. They and stock change often, so confirm on the product page before you decide.",
+ "company": {
+  "name": "YU HOME",
+  "country": "Singapore",
+  "what": "Home appliance brand selling automated laundry systems, an Essential Water Purifier, a YU STEAM PRO floor washer and eco laundry detergent sheets.",
+  "vision": "Yu Home aims to improve living lifestyles with purposefully engineered, advanced home appliances that fit into everyday life, are energy saving, and are tested for family safety.",
+  "values": "Honesty and reliability, with service, sincerity, credit, assurance and support for customers, and a no-compromise approach to after-sales service.",
+  "origin": "The site says YU HOME is a Singapore local brand that incorporates German technology, with its automated laundry systems fully assembled in Singapore.",
+  "standardWarranty": "Complimentary 2-year YUcare on-site warranty on automated laundry systems, started automatically on installation. Extended YUcare is sold separately. The Essential Water Purifier comes with complimentary 1-year YUcare.",
+  "freeServices": [
+   "Removal of your existing laundry rack at no extra charge",
+   "Free on-site site survey, booked through the contact page"
+  ]
+ },
+ "products": [
+  {
+   "handle": "automated-laundry-system-yu-ace-metallic-silver",
+   "name": "YU ACE",
+   "category": "Automated laundry system",
+   "priceSGD": 469,
+   "regularPriceSGD": 1199,
+   "summary": "Ceiling-mounted automated laundry system with 35 kg heavy-duty loading capacity.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-yu-ace-metallic-silver",
+   "colour": "Metallic Silver",
+   "loadCapacityKg": 35
+  },
+  {
+   "handle": "automated-laundry-system-yu-prime-metallic-silver",
+   "name": "YU PRIME",
+   "category": "Automated laundry system",
+   "priceSGD": 349,
+   "regularPriceSGD": 799,
+   "summary": "Ceiling-mounted automated laundry system with 35 kg heavy-duty loading capacity.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-yu-prime-metallic-silver",
+   "colour": "Metallic Silver",
+   "loadCapacityKg": 35
+  },
+  {
+   "handle": "automated-laundry-system-yu-airmax",
+   "name": "YU AIRMAX",
+   "category": "Automated laundry system",
+   "priceSGD": 679,
+   "regularPriceSGD": 1399,
+   "summary": "Described on the site as the bestseller: 7 telescopic poles, 3 hanging zones, 40 kg load capacity, 130 cm drop-down distance, with powerful airflow drying.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-yu-airmax",
+   "colour": "Metallic Silver",
+   "loadCapacityKg": 40,
+   "poles": 7,
+   "hangingZones": 3,
+   "dropDownCm": 130
+  },
+  {
+   "handle": "automated-laundry-system-yu-flex",
+   "name": "YU FLEX",
+   "category": "Automated laundry system",
+   "priceSGD": 449,
+   "regularPriceSGD": 899,
+   "summary": "Ceiling-mounted automated laundry system. Open the product page for its features.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-yu-flex",
+   "colour": "Metallic Silver"
+  },
+  {
+   "handle": "automated-laundry-system-yu-nique",
+   "name": "YU NIQUE",
+   "category": "Automated laundry system",
+   "priceSGD": 909,
+   "regularPriceSGD": 1599,
+   "summary": "Ceiling-mounted automated laundry system with 40 kg heavy-duty loading capacity and 160 kg stationary load.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-yu-nique",
+   "colour": "Space Grey",
+   "loadCapacityKg": 40,
+   "stationaryLoadKg": 160
+  },
+  {
+   "handle": "automated-laundry-system-smartlux-pro",
+   "name": "SMARTLUX PRO",
+   "category": "Automated laundry system",
+   "priceSGD": 649,
+   "regularPriceSGD": 1299,
+   "summary": "SMARTLUX series automated laundry system. Open the product page for its features.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-smartlux-pro",
+   "colour": "White"
+  },
+  {
+   "handle": "yu-turbo-automated-laundry-system",
+   "name": "YU TURBO",
+   "category": "Automated laundry system",
+   "priceSGD": 1009,
+   "regularPriceSGD": 1799,
+   "summary": "7 fully extendable poles, 3 hanging zones, 50 kg load capacity, 130 cm drop-down distance, with airflow drying and smart timers.",
+   "url": "https://yuhome.com.sg/products/yu-turbo-automated-laundry-system",
+   "colour": "Space Grey",
+   "loadCapacityKg": 50,
+   "poles": 7,
+   "hangingZones": 3,
+   "dropDownCm": 130
+  },
+  {
+   "handle": "automated-laundry-system-smartlux-lite",
+   "name": "SMARTLUX LITE",
+   "category": "Automated laundry system",
+   "priceSGD": 549,
+   "regularPriceSGD": 899,
+   "summary": "SMARTLUX series automated laundry system. Open the product page for its features.",
+   "url": "https://yuhome.com.sg/products/automated-laundry-system-smartlux-lite",
+   "colour": "White"
+  },
+  {
+   "handle": "yu-one-automated-laundry-system",
+   "name": "YU ONE",
+   "category": "Automated laundry system",
+   "priceSGD": 899,
+   "regularPriceSGD": null,
+   "summary": "Modular system that can be customised to fit smaller or unusual spaces.",
+   "url": "https://yuhome.com.sg/products/yu-one-automated-laundry-system",
+   "colour": "Black"
+  },
+  {
+   "handle": "yu-steam-pro",
+   "name": "YU STEAM PRO",
+   "category": "Floor washer",
+   "priceSGD": null,
+   "regularPriceSGD": null,
+   "summary": "Floor washer. The price is on the product page.",
+   "url": "https://yuhome.com.sg/products/yu-steam-pro"
+  },
+  {
+   "handle": "essential-water-purifier",
+   "name": "Essential Water Purifier",
+   "category": "Water purifier",
+   "priceSGD": 1009,
+   "regularPriceSGD": null,
+   "summary": "Hot, chilled and filtered water. Hot water tops out at 87 degrees Celsius for safety. Comes with complimentary 1-year YUcare. Made in South Korea with Halal certification from the Korea Muslim Federation Halal Committee.",
+   "url": "https://yuhome.com.sg/products/essential-water-purifier"
+  },
+  {
+   "handle": "eco-laundry-detergent-sheet",
+   "name": "Eco Laundry Detergent Sheets",
+   "category": "Accessory",
+   "priceSGD": 15.68,
+   "regularPriceSGD": null,
+   "summary": "Biodegradable detergent sheets, 1 sheet per load, lavender scent, hypoallergenic, no plastic bottle. 32 sheets per pack. Price shown is the 'from' price.",
+   "url": "https://yuhome.com.sg/products/eco-laundry-detergent-sheet",
+   "sheetsPerPack": 32
+  }
+ ],
+ "showrooms": [
+  {
+   "name": "YU HOME Experience Showroom",
+   "address": "Blk 26 Boon Lay Way, Tradehub 21 #01-81, Singapore 609970",
+   "hours": "Mon to Sun, 10am to 7pm. The contact page says the showroom is closed on public holidays and the showrooms page says it is open, so check before you go."
+  },
+  {
+   "name": "YU HOME @ Causeway Point",
+   "address": "1 Woodlands Square, Causeway Point #04-K07 (Level 4), Singapore 738099",
+   "hours": "Mon to Sun including public holidays, 11am to 9pm"
+  },
+  {
+   "name": "YU HOME x Courts Megastore (Tampines)",
+   "address": "50 Tampines North Drive 2 (Level 1), Singapore 528766",
+   "hours": "Mon to Fri 11am to 10pm. Sat and Sun 10am to 10pm"
+  },
+  {
+   "name": "YU HOME x Courts (Toa Payoh)",
+   "address": "460 Lorong 6 Toa Payoh (Basement 1), Singapore 310460",
+   "hours": "Mon to Sun, 11am to 10pm"
+  },
+  {
+   "name": "YU HOME x Gain City Megastore (Sungei Kadut)",
+   "address": "71 Sungei Kadut Drive (Level 2), Singapore 729577",
+   "hours": "Mon to Sun, 11am to 10pm"
+  },
+  {
+   "name": "SG Digital Lock",
+   "address": "6 Harper Road, #01-07 Leong Huat Building, Singapore 369674",
+   "hours": "Mon to Fri 10am to 7pm. Sat and Sun 11am to 7pm"
+  },
+  {
+   "name": "SmartifAi",
+   "address": "33 Ubi Avenue 3, #02-31 Vertex Tower A, Singapore 408868",
+   "hours": "Mon to Sun including public holidays, 11am to 7pm",
+   "models": [
+    "SLP",
+    "Turbo"
+   ]
+  }
+ ],
+ "pages": {
+  "home": "https://yuhome.com.sg",
+  "about": "https://yuhome.com.sg/pages/about",
+  "faq": "https://yuhome.com.sg/pages/frequently-asked-questions",
+  "showrooms": "https://yuhome.com.sg/pages/showrooms-authorized-retailers",
+  "contact": "https://yuhome.com.sg/pages/contact",
+  "insurance": "https://yuhome.com.sg/pages/insurance",
+  "compare": "https://yuhome.com.sg/pages/compare-systems",
+  "collection": "https://yuhome.com.sg/collections/automated-laundry-systems",
+  "shipping": "https://yuhome.com.sg/policies/shipping-policy",
+  "refund": "https://yuhome.com.sg/policies/refund-policy",
+  "privacy": "https://yuhome.com.sg/policies/privacy-policy",
+  "terms": "https://yuhome.com.sg/policies/terms-of-service"
+ },
+ "faqs": [
+  {
+   "q": "Can YU HOME remove my existing laundry rack? Is there an extra charge?",
+   "a": "Yes, at no extra charge. Any holes left are patched with white cement. Painting over the patched areas is not included."
+  },
+  {
+   "q": "What power does the system need?",
+   "a": "An electrical connection: either a dedicated light point (6 Amp, 0.75mm2 cable) or a standard power socket (220V / 10 Amp)."
+  },
+  {
+   "q": "Does the LED help with drying?",
+   "a": "No. It is for lighting, so you do not need a separate ceiling light."
+  },
+  {
+   "q": "Can the system be installed outdoors?",
+   "a": "It is an indoor system. The site says outdoor installation is possible only where the area is well sheltered from direct rain and harsh weather. It cannot be pushed out of the window."
+  },
+  {
+   "q": "Does it use a lot of electricity?",
+   "a": "The site says the lifting function uses less than 10 cents of electricity a month, and the Solar Heat-Air Drying function costs about $0.24 an hour, at least 9 times more energy efficient than conventional dryers."
+  },
+  {
+   "q": "How low does the system drop?",
+   "a": "Down to 130 cm from the ceiling. A free on-site assessment can recommend a system for your space."
+  },
+  {
+   "q": "What space does installation need?",
+   "a": "The FAQ gives two figures: length 150 cm x width 70 cm, and a minimum of 145 cm x 75 cm. For smaller or unusual spaces the site recommends YU ONE, the modular system."
+  },
+  {
+   "q": "What are the auto-stop safety timers?",
+   "a": "Dual UV lights 30 minutes. Solar heat air function 2 hours. Wind air drying 2 hours. Negative ionizer 2 hours. The drying function runs up to 3 hours and then switches off."
+  },
+  {
+   "q": "What is the loading capacity?",
+   "a": "YU PRIME and YU ACE 35 kg. YU NIQUE 40 kg heavy-duty and 160 kg stationary load. Across models the maximum is 40 kg to 50 kg."
+  },
+  {
+   "q": "Are the poles extendable?",
+   "a": "Yes, up to a maximum length of 230 cm."
+  },
+  {
+   "q": "Do I need to register the warranty?",
+   "a": "No. It starts automatically once the system is installed. Every system includes complimentary 2-year YUcare on-site warranty. Extended YUcare can be bought for longer cover."
+  },
+  {
+   "q": "Does the price include installation?",
+   "a": "Yes, for standard installation on concrete ceilings below 2.8 m with a nearby power source. False ceilings or ceilings above 2.8 m carry a $160 surcharge, and reinforcement work is not provided by YU HOME."
+  },
+  {
+   "q": "What colours are there?",
+   "a": "PRIME, ACE, FLEX and AIRMAX: Metallic Silver. NIQUE and TURBO: Space Grey. YU ONE: Black. SMARTLUX series: White."
+  },
+  {
+   "q": "Is it rust-resistant?",
+   "a": "Yes. The systems are made from aluminium alloy."
+  },
+  {
+   "q": "How long does installation take and is it dusty?",
+   "a": "About 1.5 to 2 hours. Minimal drilling, and installers use dust covers."
+  },
+  {
+   "q": "Is YU HOME a China-based company?",
+   "a": "No. The site says it is a Singapore local brand that incorporates German technology, with systems fully assembled in Singapore."
+  },
+  {
+   "q": "Can it be relocated if I move house?",
+   "a": "Yes. For concrete ceilings the relocation service (dismantle and reinstall) is available from SGD 240. Any reinforcement at the new home is arranged by the homeowner."
+  },
+  {
+   "q": "Is it suitable for blankets and bedding?",
+   "a": "Yes. Most models have a dedicated Blanket Zone. Follow the model's load capacity."
+  },
+  {
+   "q": "Can I control it from my phone?",
+   "a": "Selected models have App Control. All models come with a remote control."
+  },
+  {
+   "q": "What happens in a power outage?",
+   "a": "The system stops temporarily and works as normal once power returns."
+  },
+  {
+   "q": "Is it safe with children around?",
+   "a": "Selected models have obstacle detection."
+  },
+  {
+   "q": "Can I see the products first?",
+   "a": "Yes, at the YU HOME Experience Store and the showrooms and authorised retailers listed on the site."
+  },
+  {
+   "q": "Why is the water purifier's hot water at most 87 degrees Celsius?",
+   "a": "At 100 degrees water boils and makes steam, which makes the flow unstable and risks scalding or splash-back. 87 degrees is the safer setting."
+  },
+  {
+   "q": "What does the water purifier use on standby?",
+   "a": "The site says about $0.8 a month in standby mode. Heating is 2600 W and chilled water is about 70 W."
+  }
+ ],
+ "terms": {
+  "yucare": "Automated laundry systems include complimentary 2-year YUcare on-site warranty, active automatically after installation. Extended YUcare is available for purchase. The Essential Water Purifier includes 1-year YUcare.",
+  "safeNest": {
+   "summary": "Safe Nest is complimentary home insurance arranged under a group policy taken by YU HOME and underwritten by Chubb Insurance Singapore Limited. Open to Singapore residents aged 18 and above who meet a minimum spend on YU HOME. All benefits are subject to the group policy wording.",
+   "classic": {
+    "minimumSpendSGD": 600,
+    "homeContentsSGD": 6000,
+    "renovationsSGD": null,
+    "alternativeAccommodationSGD": 2000,
+    "glassBreakageSGD": 500,
+    "assistance24h": true,
+    "durationMonths": 12
+   },
+   "premium": {
+    "minimumSpendSGD": 1000,
+    "homeContentsSGD": 18000,
+    "renovationsSGD": 15000,
+    "alternativeAccommodationSGD": 2000,
+    "glassBreakageSGD": 500,
+    "assistance24h": true,
+    "durationMonths": 12
+   },
+   "eventsCovered": [
+    "Fire, lightning or explosion",
+    "Theft, attempted theft or burglary",
+    "Malicious damage or vandalism",
+    "Water damage from burst, leaking or overflowing pipes"
+   ],
+   "page": "https://yuhome.com.sg/pages/insurance"
+  },
+  "installation": "Standard installation is included for concrete ceilings below 2.8 m with a nearby power source. False ceilings or ceilings above 2.8 m carry a $160 surcharge. Reinforcement work is the homeowner's to arrange. Relocation from SGD 240.",
+  "delivery": "Applies to accessories bought without a system or purifier. Free door-to-door delivery in Singapore for purchases of S$60 nett and above. Below that, S$5 standard (7 to 10 days) or S$7.50 expedited (3 to 5 days). Page: https://yuhome.com.sg/policies/shipping-policy",
+  "refunds": "Refunds and returns must be requested within 30 days of delivery, with proof of purchase and the system in original condition with all accessories. One 1-to-1 exchange is allowed per purchase. Misuse, third-party repairs and similar are non-returnable. Page: https://yuhome.com.sg/policies/refund-policy"
+ },
+ "contact": {
+  "phone": "+65 6815 8888",
+  "phoneHours": "10am to 7pm, except Mondays, Sundays and public holidays",
+  "contactPage": "https://yuhome.com.sg/pages/contact",
+  "showroomVisitPage": "https://yuhome.com.sg/pages/showrooms-authorized-retailers",
+  "showroom": "YU HOME Experience Showroom, Blk 26 Boon Lay Way, Tradehub 21 #01-81, Singapore 609970",
+  "showroomHours": "Daily 10am to 7pm. Check the contact page for public holidays.",
+  "formTypes": [
+   "Doorstep Demonstration",
+   "General Enquiry",
+   "Technical Support",
+   "Free site survey"
+  ],
+  "pressEmail": "marketing@yuhome.com.sg",
+  "pressEmailNote": "Listed on the contact page for press and marketing."
+ }
+}

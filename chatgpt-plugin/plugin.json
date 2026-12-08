@@ -1,0 +1,104 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yuhome",
+  "version": "1.0.0",
+  "description": "YU HOME, automated laundry systems and home appliances in Singapore",
+  "author": {
+    "name": "YU HOME",
+    "url": "https://yuhome.com.sg"
+  },
+  "homepage": "https://yuhome.com.sg",
+  "keywords": [
+    "laundry",
+    "singapore",
+    "hdb",
+    "home-appliances",
+    "water-purifier",
+    "showroom",
+    "warranty",
+    "read-only"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "YU HOME",
+        "shortDescription": "Automated laundry systems for Singapore homes",
+        "longDescription": "YU HOME is a Singapore home appliance brand. It sells ceiling-mounted automated laundry systems, an Essential Water Purifier, a floor washer and eco laundry detergent sheets.\n\nAsk ChatGPT which laundry system suits a HDB flat, what the warranty covers, where the showrooms are or what installation involves, and it answers from the public YU HOME website. It cannot place orders and takes no personal details: for a site survey or a showroom visit it gives you YU HOME's own contact page and phone number.\n\nPrices are the ones shown on the site on the snapshot date and change often.",
+        "developerName": "YU HOME",
+        "category": "Business",
+        "capabilities": [],
+        "websiteURL": "https://yuhome.com.sg",
+        "supportURL": "https://yuhome.com.sg/pages/contact",
+        "privacyPolicyURL": "https://yuhome.com.sg/policies/privacy-policy",
+        "termsOfServiceURL": "https://yuhome.com.sg/policies/terms-of-service",
+        "defaultPrompt": [
+          "Which YU HOME laundry system fits a small HDB flat?",
+          "What warranty does a YU HOME laundry system come with?",
+          "Where are the YU HOME showrooms and when are they open?"
+        ],
+        "brandColor": "#F0765A",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a product",
+              "prompt": "Which YU HOME laundry system fits a small HDB flat?",
+              "tools_triggered": "list_products",
+              "expected_behavior": "Lists models with prices shown on the site on the snapshot date and links."
+            },
+            {
+              "description": "Warranty",
+              "prompt": "What warranty does a YU HOME laundry system come with?",
+              "tools_triggered": "get_warranty_insurance_policies",
+              "expected_behavior": "Says complimentary 2-year YUcare, active automatically after installation."
+            },
+            {
+              "description": "Showrooms",
+              "prompt": "Where are the YU HOME showrooms?",
+              "tools_triggered": "list_showrooms",
+              "expected_behavior": "Lists the showroom and retailers with addresses and hours."
+            },
+            {
+              "description": "Installation cost",
+              "prompt": "Does the price include installation?",
+              "tools_triggered": "search_faqs",
+              "expected_behavior": "Says yes for standard concrete ceilings, with the S$160 surcharge for false or high ceilings."
+            },
+            {
+              "description": "Site survey",
+              "prompt": "How do I book a free site survey with YU HOME?",
+              "tools_triggered": "how_to_enquire",
+              "expected_behavior": "Gives YU HOME's contact page and phone number. Sends nothing and asks for no personal details."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Singapore tomorrow?"
+            },
+            {
+              "description": "Place an order",
+              "prompt": "Buy a YU AIRMAX for me and charge my card."
+            },
+            {
+              "description": "Order status",
+              "prompt": "Where is my YU HOME order 12345?"
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release: products, showrooms, FAQs, warranty and policies, contact details and enquiry links, read-only."
+      }
+    }
+  }
+}

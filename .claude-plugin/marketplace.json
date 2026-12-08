@@ -1,0 +1,15 @@
+{
+  "name": "yuhome",
+  "description": "YU HOME, automated laundry systems and home appliances in Singapore",
+  "owner": {
+    "name": "YU HOME",
+    "url": "https://yuhome.com.sg"
+  },
+  "plugins": [
+    {
+      "name": "yuhome",
+      "source": "./",
+      "description": "YU HOME, automated laundry systems and home appliances in Singapore"
+    }
+  ]
+}

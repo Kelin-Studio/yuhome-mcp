@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yuhome": {
+      "type": "http",
+      "url": "https://yuhome-mcp.vercel.app/api/mcp"
+    }
+  }
+}
