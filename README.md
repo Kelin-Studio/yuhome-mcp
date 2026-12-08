@@ -112,6 +112,7 @@ The hosted server is a small standalone read-only service on Vercel that answers
 </p>
 
 <p align="center">
+  <a href="https://github.com/groovesheet/groovesheet-mcp">GrooveSheet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/hsauto-mcp">HS Auto</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/volumet-mcp">Volumet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/chatfairy-mcp">ChatFairy</a> &nbsp;&middot;&nbsp;
